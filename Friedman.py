@@ -39,7 +39,7 @@ sorted_algs = [algorithms[i] for i in sorted_idx]
 sorted_ranks = avg_ranks[sorted_idx]
 
 # Gráfico de barras horizontales
-plt.figure(figsize=(12, 7))
+plt.figure(figsize=(12, 6))
 sns.set_style("whitegrid")
 palette = sns.color_palette("viridis", k)
 bars = plt.barh(range(k), sorted_ranks, color=palette, edgecolor='black', linewidth=1.2)
